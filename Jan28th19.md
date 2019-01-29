@@ -1,5 +1,5 @@
 ### Scout Hiking @ Sanborn Park
-  > > > > After Akhil's Tamil class @ DeAnza college, We rushed back to home. We quickly finished our lunch at home.There we go ! , we are on our way to Sanborn .
+  After Akhil's Tamil class @ DeAnza college, We rushed back to home. We quickly finished our lunch at home.There we go ! , we are on our way to Sanborn .
 
    It was a 15 minutes journey from our home at Saratoga Road. We crossed the colorful Saratoga Downtown ,decorated with lights on our way. We reached the park around 12.40 pm.I was imagining a $3 entrance fee to the park. Usually I dont carry money on my wallet. Thanks to the purchase of mattress we did couple of days ago, I had some money left on the wallet.Surprisingly the park had an entrance fee of $6, later I realized it was worth.
 
