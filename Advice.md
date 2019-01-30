@@ -8,5 +8,5 @@ Every mind in the world is unique and precious. It has enormous potential to cre
 
 To liberate it from these shackles, do we need motivation ?. If we think yes, then we fall pray for corporate gurus who can give some temporary anesthesia and make you addicted. As I said in the earlier , no one in the world  has grown such heights to give an advise or to motivate any one.
 
-Just think every one born equally and have a very beautiful and strong mind. Just to tap its potential and realize what it can do , will you go to someone else ?. Is there any one who can read the secrets of your mind or soul.
+Just think every one born equally and has a very beautiful and strong mind. Just to tap its potential and realize what it can do , will you go to someone else ?. Is there any one who can read the secrets of your mind or soul.
 You are the only one who has the magic key to open it. Just relax and think over these lines.
