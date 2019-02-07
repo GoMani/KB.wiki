@@ -1,0 +1,7 @@
+We always tend to do mistakes when we are great anger.It seems like an uncontrollable emotion, leading us to horrible things.But I see it in a different perspective.If the anger has tremendous power to destroy things, why can't that be used to thrive positive energy.
+
+Whenever you get anger, just use this to pump it your long term goal. Just ask if this situation which created an anger in you is related to your long term goal. If not then why we need to worry, this moment has already gone. But use this anger to reach your vision. Tell to your mind, this would not have happened if you have reached the goal.
+
+Someones anger at the society lead to great revolutions. History had proved lot of times. It may be destructive or prospective based on how they used their anger. Gandhi made to get down of the train, he got the anger. The anger turned to the independence of great nation. Just imagine ,if he could have used the anger to fight with the person  there itself, then there is no revolution and we might not have known Gandhi for ever.
+
+Anger is a trigger to make change in life. Does it mean , everyone get anger and good for health ?. No . Anger has to have right reason and should not be for silly things and negativity.
